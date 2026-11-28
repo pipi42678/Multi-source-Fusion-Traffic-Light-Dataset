@@ -34,4 +34,3 @@ The pipeline will generate two decoupled datasets:
 
 ## ⚠️ License & Disclaimer
 This project is intended for **academic research purposes only**. All raw images belong to their respective original authors. Users must download the original datasets from their official sources and strictly comply with the original licenses. 
-This project is intended for **academic research purposes only**. All raw images belong to their respective original authors. Users must download the original datasets from their official sources and strictly comply with the original licenses. 
